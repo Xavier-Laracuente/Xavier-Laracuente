@@ -1,8 +1,10 @@
 ## About me
 
-I am a PhD candidate in Dr. Klimov's lab at George Mason University. Currently, I am studying absolute free energy perturbation (FEP) methods and applying them to the binding interactions between VEEV capsid NLS peptides (`minNLS` and `coreNLS`) and the nuclear import protein importin-α (impα).
+I am a PhD candidate in Dr. Klimov's lab at George Mason University. 
 
-Our recent publication combined alchemical transfer FEP, REST molecular dynamics, and our previous "laissez faire" spherical restraint to investigate the binding thermodynamics of `coreNLS` and impα.
+Currently, I am studying absolute free energy perturbation (FEP) methods and applying them to the binding interactions between VEEV capsid NLS peptides (minNLS and coreNLS) and the nuclear import protein importin-α (impα).
+
+Our recent publication combined alchemical transfer FEP, REST molecular dynamics, and our previous "laissez faire" spherical restraint to investigate the binding thermodynamics of coreNLS and impα.
 
 _ _ _
 - Ongoing project: Continue alchemical transfer simulations of VEEV NLS peptides 
