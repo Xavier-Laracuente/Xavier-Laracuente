@@ -4,7 +4,7 @@ I am a PhD candidate in Dr. Klimov's lab at George Mason University. Currently, 
 
 Our recent publication combined alchemical transfer FEP, REST molecular dynamics, and our previous "laissez faire" spherical restraint to investigate the binding thermodynamics of `coreNLS` and impα.
 
-...
+_ _ _
 - Ongoing project: Continue alchemical transfer simulations of VEEV NLS peptides 
 - Research interests: increasing sampling and computational efficiency of alchemical FEP simulations
 - Future directions: λ‑dynamics and mapping binding entropy changes
